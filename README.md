@@ -24,7 +24,7 @@ Before running the bot, ensure you have the following installed and configured:
 
 **1. Clone the repository:**
 ```bash
-git clone [https://github.com/yourusername/AI-Calendar-Manager-Telegram-Google-Calendar-.git](https://github.com/yourusername/AI-Calendar-Manager-Telegram-Google-Calendar-.git)
+git clone https://github.com/Wei-Hui-Yuan/AI-Calendar-Manager-Telegram-Google-Calendar-.git
 cd AI-Calendar-Manager-Telegram-Google-Calendar-
 ```
 
